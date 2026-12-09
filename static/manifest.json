@@ -1,0 +1,14 @@
+{
+    "name": "Pocket Planner",
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#ef95c2",
+    "icons": [
+      {
+        "src": "squareLogo.png",
+        "type": "image/png",
+        "sizes": "512x512"
+      }
+    ]
+  }
+  
