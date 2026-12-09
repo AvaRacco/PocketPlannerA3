@@ -1,5 +1,7 @@
 <script>
 	import favicon from '#lib/assets/pocketPlanner.png';
+	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 	import '../app.css'
 	let { children } = $props();
 </script>
@@ -15,5 +17,14 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com">
 	<link href="https://fonts.googleapis.com/css2?family=Belanosima:wght@400;600;700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
 </svelte:head>
+
+<header><ul>
+	<li aria-current={page.url.pathname === '/' ? 'page' : undefined}>
+		<a href={resolve('/')}>List</a>
+	</li>
+	<li aria-current={page.url.pathname === '/notes' ? 'page' : undefined}>
+		<a href={resolve('/notes')}>Notes</a>
+	</li>
+</ul></header>
 
 {@render children()}

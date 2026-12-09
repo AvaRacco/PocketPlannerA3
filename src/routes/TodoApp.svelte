@@ -24,6 +24,7 @@
         // prevent form submission from destroying page
         event.preventDefault();
 
+
         // convert input date to readable format
         let dateRaw = new Date(dueDate);
         if (dateRaw instanceof Date && !isNaN(dateRaw)) {
@@ -82,7 +83,6 @@
     <h2 class="instructions">Add item here:</h2>
     <div class="properties">
         <input type="text" name="todo-item" id="todo-item" bind:value={todoItem}>
-    <script>…</script>
 
         <div class="dateTime">
             <label for="date">Date: </label>
@@ -147,6 +147,14 @@
 
 <!-- CSS START ------------------------------------->
 <style>
+
+/* Header styles ------------------------------ */
+.header {
+    a {
+        text-decoration: none;
+        list-style: none;
+    }
+}
 
     .createItem {
         background-color: pink;
@@ -283,6 +291,7 @@
     .dateTime {
         padding-top: .8vw;
     }
+
 
     /* Media Queries ------------------------------ */
 @media screen and (max-width: 450px) {
