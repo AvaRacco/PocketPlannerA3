@@ -149,15 +149,9 @@
 <style>
 
 /* Header styles ------------------------------ */
-.header {
-    a {
-        text-decoration: none;
-        list-style: none;
-    }
-}
 
     .createItem {
-        background-color: pink;
+        background-color: #fec1cb;
         padding-top: .5vw;
         padding-left: 2vw;
         padding-right: 2vw;

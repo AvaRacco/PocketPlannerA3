@@ -2,6 +2,8 @@
     import TodoApp from './TodoApp.svelte';
 </script>
 
-<h1>Pocket Planner</h1>
+<div class="everythingList">
+    <h1>Pocket Planner</h1>
 
-<TodoApp />
+    <TodoApp />
+</div>

@@ -14,13 +14,17 @@
     }
 </script>
 
-<h1>Notes</h1>
+<div class="everythingNotes">
 
-<textarea name="notes" id="notes" bind:value={notes} onchange={updateNotes}></textarea>
+    <h1>Notes</h1>
 
-<style>
-    textarea {
-        width: 100%;
-        min-height: 500px
-    }
-</style>
+    <textarea name="notes" id="notes" bind:value={notes} onchange={updateNotes}></textarea>
+
+    <style>
+        textarea {
+            width: 100%;
+            min-height: 500px
+        }
+    </style>
+
+</div>
