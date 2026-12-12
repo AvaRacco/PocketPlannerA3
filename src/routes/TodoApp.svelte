@@ -151,7 +151,7 @@
 /* Header styles ------------------------------ */
 
     .createItem {
-        background-color: #fec1cb;
+        background-color: #f79baa;
         padding-top: .5vw;
         padding-left: 2vw;
         padding-right: 2vw;
@@ -194,18 +194,21 @@
         background-color: rgb(255, 217, 0);
         padding-left: 1vw;
         width: fit-content;
+        border: 4px solid rgb(214, 183, 6);
     }
 
     .overdue {
         background-color: rgb(255, 83, 71);
         padding-left: 1vw;
         width: fit-content;
+        border: 4px solid rgb(193, 39, 28);
     }
 
     .notUrgent {
         background-color: rgb(124, 202, 241);
         padding-left: 1vw;
         width: fit-content;
+        border: 4px solid rgb(83, 177, 224);
     }
 
     .noHighlight {
@@ -219,14 +222,14 @@
             margin-left: 1.3vw;
             margin-right: 1.3vw;
             font-family: "Oswald", sans-serif;
-            font-size: 1rem;
+            font-size: 1.2rem;
             
         }
         h3 {
             padding-top: 3vw;
             padding-bottom: 1vw;
-            margin-bottom: 0;
-            font-size: 1.6rem;
+            margin: 0;
+            font-size: 1.8rem;
         }
     }
 
@@ -236,13 +239,14 @@
         display: flex;
          
         .btnLabel {
-            padding-right: 2vw;
+            padding-right: 1.5vw;
+            font-size: 1.2rem;
         }
     }
 
     .instructions {
         margin-bottom: 0;
-        font-size: 1.4rem;
+        font-size: 1.8rem;
     }
 
     input#important {
@@ -274,7 +278,7 @@
         font-family: "Oswald", sans-serif;
         font-size: 1rem;
         border-radius: 10px;
-        font-size: 1.1rem;
+        font-size: 1.2rem;
     }
 
     .properties {
@@ -284,6 +288,7 @@
     
     .dateTime {
         padding-top: .8vw;
+        font-size: 1.2rem;
     }
 
 

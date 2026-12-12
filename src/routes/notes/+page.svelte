@@ -22,8 +22,14 @@
 
     <style>
         textarea {
-            width: 100%;
-            min-height: 500px
+            width: 95%;
+            min-height: 500px;
+            background-color: white;
+            padding-left: 1vw;
+            padding-right: 1vw;
+            padding-top: 2vw;
+            padding-bottom: 2vw;
+            border-radius: 10px;
         }
     </style>
 
