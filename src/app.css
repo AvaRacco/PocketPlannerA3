@@ -54,3 +54,28 @@ a:hover {
     background-color: #b2edb0;
     padding: 5vw;
 }
+
+textarea {
+
+
+            background-image: url('lib/assets/paper2.png');
+            background-size: cover;
+            margin: 0;
+            background-position: fixed;
+            text-decoration: underline;
+        }
+
+input#red {
+        accent-color: rgb(255, 83, 71);
+        scale: 1.5;
+    }
+
+    input#blue {
+        accent-color: rgb(51, 77, 205);
+        scale: 1.5;
+    }
+
+    input#black {
+        accent-color: rgb(0, 0, 0);
+        scale: 1.5;
+    }

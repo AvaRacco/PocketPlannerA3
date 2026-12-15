@@ -135,7 +135,7 @@
                 <input type="checkbox" bind:checked={item.done} onchange= {saveList}>
                 <span class:done={item.done}>{item.text} 
                     {#if item.dueDate != null}<span>DUE: {item.dueDate}</span>{/if}
-                    <span>Due Time: {item.dueTime}</span>
+                     {#if item.dueTime != null}<span>Due Time: {item.dueTime}</span>{/if}
                 </span>
                 <button type="button" onclick={() => removeItem(index)}>REMOVE</button>
             </li>
