@@ -2,7 +2,9 @@
     import {onMount} from 'svelte';
     let notes = $state('');
     let storedNotes;
+    let notesColour = $state('black');
 
+    //keeping the notes stored
     onMount(() => {
         storedNotes = localStorage.getItem('storedNotes');
         if (storedNotes) {
@@ -22,21 +24,23 @@
      <div class="radio">
 
         <div class="btnLabel">
-            <input type="radio" name="category" id="red" value="red">
+            <input type="radio" name="category" id="black" value="black" bind:group={notesColour}>
+            <label for="black">Black</label>
+        </div>
+        <div class="btnLabel">
+            <input type="radio" name="category" id="red" value="red"  bind:group={notesColour}>
             <label for="red">Red</label>
         </div>
         <div class="btnLabel">
-            <input type="radio" name="category" id="blue" value="blue">
+            <input type="radio" name="category" id="blue" value="blue" bind:group={notesColour}>
             <label for="blue">Blue</label>
-        </div>
-        <div class="btnLabel">
-            <input type="radio" name="category" id="black" value="black">
-            <label for="black">Black</label>
         </div>
 
     </div>
 
-    <textarea name="notes" id="notes" bind:value={notes} onchange={updateNotes}></textarea>
+    <textarea class="{notesColour}" name="notes" id="notes" bind:value={notes} onchange={updateNotes}>
+
+    </textarea>
 
     <style>
         textarea {
@@ -52,7 +56,9 @@
             font-size: 1.4rem;
         }
 
-        
+        h2 {
+            margin-bottom: 0;
+        }
 
     </style>
 

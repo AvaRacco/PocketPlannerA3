@@ -4,4 +4,6 @@ On here you can make a to-do list, categorize the items in it by highlight, and 
 
 You can set the due date and due time to help with planning too.
 
-This is also available to download! How fun!
+There's also a second page where you can keep track of notes and pick the colour pen you want to use when doing so.
+
+This is available to download too! How fun!
