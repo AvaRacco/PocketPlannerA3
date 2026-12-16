@@ -12,20 +12,21 @@ h1 {
 
 li {
     font-family: "Belanosima", sans-serif;
-    font-size: 1.4rem;
+    font-size: 1.425rem;
 }
 
 header {
     padding-top: 3vw;
     background-image: url('lib/assets/header.jpg');
     background-size: cover;
+    background-position: right top;
     margin: 0;
     
     ul {
         margin: 0;
         display: flex;
         justify-content: flex-end;
-        padding-right: 5vw;
+        padding-right: 10px;
     }
     a {
         text-decoration: none;
@@ -34,9 +35,11 @@ header {
 
     li {
         list-style: none;
-        padding-left: 9vw;
-        padding-bottom: 1vw;
+        padding-bottom: 0.5rem;
+        padding-top: 0.5rem;
         font-size: 1.8rem;
+        text-align: center;
+        flex-basis: 25%;
     }
 }
 
@@ -44,6 +47,8 @@ a:hover {
     text-decoration: underline;
     color: rgb(127, 127, 127);
 }
+
+/* The notes page styling */
 
 .everythingList {
     background-color: #fec1cb;
@@ -56,32 +61,30 @@ a:hover {
 }
 
 textarea {
-
-
-            background-image: url('lib/assets/paper2.png');
-            background-size: cover;
-            margin: 0;
-            background-position: fixed;
-            background-attachment:scroll;
-        }
+    background-image: url('lib/assets/paper3.png');
+    margin: 0;
+    background-attachment:local;
+    resize: none;
+    scrollbar-width: none;   
+}
 
 input#red {
         accent-color: rgb(255, 83, 71);
         scale: 1.5;
-    }
+}
 
 input#blue {
         accent-color: rgb(31, 55, 173);
         scale: 1.5;
-    }
+}
 
 input#black {
         accent-color: rgb(0, 0, 0);
         scale: 1.5;
-    }
+}
 
 .red {
-    color: rgb(255, 83, 71);
+    color: rgb(227, 61, 49);
 }
 
 .blue {
@@ -103,3 +106,38 @@ input#black {
             font-size: 1.2rem;
         }
     }
+
+
+
+ /* Media Queries ------------------------------ */
+
+@media screen and (max-width: 640px) {
+    textarea{
+        max-width: 100%;
+    }
+    .radio {
+        padding-top: 3vw;
+        padding-bottom: 3vw;
+         
+        .btnLabel {
+            padding-right: 5vw;
+        }
+    }
+    
+}
+
+@media screen and (max-width: 450px) {
+    .everythingList{
+        padding-bottom: 20vw;
+    }
+    header li {
+        flex-basis: 26%;
+    }
+
+}
+
+@media screen and (max-width: 400px) {
+    header li {
+        flex-basis: 29%;
+    }
+}

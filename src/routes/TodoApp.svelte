@@ -151,13 +151,14 @@
 /* Header styles ------------------------------ */
 
     .createItem {
-        background-color: #f79baa;
+        background-color: #f091a1;
         padding-top: .5vw;
         padding-left: 2vw;
         padding-right: 2vw;
         padding-bottom: 2.5vw;
         border-radius: 30px;
         width: fit-content;
+        filter: drop-shadow(5px 5px 5px #b55f6d);
     }
 
     .done {
@@ -274,11 +275,37 @@
         scale: 1.5;
     }
 
+    input[type = date] {
+        background-color: rgb(164, 233, 164);
+        border: solid rgb(69, 105, 69) 2px;
+        border-radius: 10px;
+        padding: 0.3vw;
+        font-family: 'Oswald', sans-serif;
+        font-size: 1em;
+    }
+
+    input[type = time] {
+        background-color: rgb(164, 233, 164);
+        border: solid rgb(69, 105, 69) 2px;
+        border-radius: 10px;
+        padding: 0.3vw;
+        font-family: 'Oswald', sans-serif;
+        font-size: 1em;
+    }
+
+    input[type = text] {
+        border: solid rgb(69, 105, 69) 2px;
+        border-radius: 10px;
+        padding: 0.3vw;
+        font-family: 'Oswald', sans-serif;
+        font-size: 1em;
+    }
+
     .addItem {
         font-family: "Oswald", sans-serif;
         font-size: 1rem;
         border-radius: 10px;
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
 
     .properties {
@@ -287,13 +314,14 @@
     }
     
     .dateTime {
-        padding-top: .8vw;
+        padding-top: 1.5vw;
         font-size: 1.2rem;
     }
 
 
     /* Media Queries ------------------------------ */
 @media screen and (max-width: 450px) {
+
     .createItem {
         padding-top: 1vw;
         padding-left: 3vw;
@@ -301,6 +329,7 @@
         padding-bottom: 3.5vw;
         border-radius: 20px;
         width: 90%;
+        margin-bottom: 2vw;
     }
     .radio {
         padding-top: 4vw;
@@ -314,7 +343,7 @@
     }
 
     .dateTime {
-        padding-top: 3vw;
+        padding-top: 4vw;
     }
 
     .important {
