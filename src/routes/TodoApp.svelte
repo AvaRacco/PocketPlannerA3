@@ -215,6 +215,7 @@
     .noHighlight {
         padding-left: 1vw;
         width: fit-content;
+        border: 4px solid #fec1cb;
     }
 
     .todo-list {
@@ -224,6 +225,7 @@
             margin-right: 1.3vw;
             font-family: "Oswald", sans-serif;
             font-size: 1.2rem;
+            border: 2px solid rgb(21, 21, 21);
             
         }
         h3 {
@@ -301,11 +303,13 @@
         font-size: 1em;
     }
 
+
     .addItem {
         font-family: "Oswald", sans-serif;
-        font-size: 1rem;
         border-radius: 10px;
-        font-size: 1rem;
+        font-size: 1.2em;
+        background-color: rgb(233, 223, 164);
+        border: solid rgb(240, 200, 22) 4px;
     }
 
     .properties {

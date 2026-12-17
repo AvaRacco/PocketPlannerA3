@@ -53,7 +53,7 @@
             padding-bottom: 2vw;
             border-radius: 10px;
             font-family: "Caveat", cursive;
-            font-size: 1.4rem;
+            font-size: 1.44rem;
         }
 
         h2 {
